@@ -266,7 +266,7 @@ body {
 .vector-map-container path {
   fill: #272c34;
   stroke: #121519;
-  stroke-width: 1.5;
+  stroke-width: 0.7;
   transition: fill 0.4s ease, filter 0.4s ease;
 }
 
